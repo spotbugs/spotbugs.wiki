@@ -12,3 +12,4 @@
 * [SpotBugs detector targeting static files](https://github.com/spotbugs/spotbugs/issues/186)
 * [Move built-in detectors to plugin](https://github.com/spotbugs/spotbugs/issues/193)
 * [Remove dependency on JSR305 annotations](https://github.com/spotbugs/spotbugs/issues/421)
+* Support Incremental Build (to run in pull-request build etc.)
