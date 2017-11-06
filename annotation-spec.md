@@ -11,7 +11,6 @@
 
 # @TypeQualifierNickname
 ## @RegEx
-## @CheckForNull
 ## @CheckForSigned
 ## @Detained
 ## @Tainted
@@ -72,6 +71,7 @@ void main() {
 
 # Dropped annotations
 
-* `@CleanupObligation`, `@CreatesObligation` ... use `AutoCloseable`
-* `@DefaultAnnotation`, `@DefaultAnnotationForFields`, `@DefaultAnnotationForMethods` and `@DefaultAnnotationForParameters` ... use `@TypeQualifierDefault`
+* `@CleanupObligation`, `@CreatesObligation` ... use `AutoCloseable` instead
+* `@DefaultAnnotation`, `@DefaultAnnotationForFields`, `@DefaultAnnotationForMethods` and `@DefaultAnnotationForParameters` ... use `@TypeQualifierDefault` instead
 * `@Confidence`
+* `@CheckForNull` ... use `@Nullable` instead
