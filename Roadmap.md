@@ -12,3 +12,4 @@
 * [SpotBugs detector targeting static files](https://github.com/spotbugs/spotbugs/issues/186)
 * [Move built-in detectors to plugin](https://github.com/spotbugs/spotbugs/issues/193)
 * Support Incremental Build (to run in pull-request build etc.)
+* Support [JSR330](https://jcp.org/en/jsr/detail?id=330) and [JSR250](https://jcp.org/en/jsr/detail?id=250) for detectors (e.g. use `@Inject` for `BugReporter` and `AnalysisContext`)
