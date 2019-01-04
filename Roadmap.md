@@ -14,3 +14,5 @@
 * Support Incremental Build (to run in pull-request build etc.)
 * Support [JSR330](https://jcp.org/en/jsr/detail?id=330) and [JSR250](https://jcp.org/en/jsr/detail?id=250) for detector (e.g. use `@Inject` for `BugReporter` and `AnalysisContext`)
 * Support [ServiceLoader](https://docs.oracle.com/javase/9/docs/api/java/util/ServiceLoader.html) to load plugin and/or detector
+* Remove [scripts](https://github.com/spotbugs/spotbugs/tree/release-3.1/spotbugs/src/scripts) that is not used by users and not so testable
+* Support plugin developers to use Jigsaw module system
