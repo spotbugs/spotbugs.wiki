@@ -1,3 +1,5 @@
+2021/Dec/8 UPDATE: This roadmap page is inactive.
+
 # Roadmap (WIP)
 
 ## [4.0.0](https://github.com/spotbugs/spotbugs/milestone/2)
